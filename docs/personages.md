@@ -2,10 +2,12 @@
 
 De belangrijkste personages uit dit universum.
 
-Vervang de drie regels met `VUL AAN` door echte personages, en vul de tabel verder aan tot ze er **minstens vijf** bevat.
-
-| Naam | Rol | Eerste verschijning |
-|---|---|---|
-| VUL AAN | VUL AAN | VUL AAN |
-| VUL AAN | VUL AAN | VUL AAN |
-| VUL AAN | VUL AAN | VUL AAN |
+| Naam                             | Rol                                                                                                                                                                              | Eerste verschijning |
+| -------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------- |
+| Michael De Santa                 | Gepensioneerde bankovervaller die zijn eigen dood in scène zette en nu onder getuigenbescherming in een villa in Rockford Hills woont. Rijk, verveeld en in volle midlifecrisis. | Prologue            |
+| Franklin Clinton                 | Jonge gast uit Strawberry die auto's terughaalt voor een louche autoverkoper. Wil weg uit het bendeleven en ziet in Michael een mentor.                                          | Franklin and Lamar  |
+| Trevor Philips                   | Michaels oude partner in de misdaad: onvoorspelbaar, gewelddadig en vaak hilarisch. Leidt vanuit Sandy Shores zijn eigen "bedrijf", Trevor Philips Enterprises.                  | Prologue            |
+| Lester Crest                     | Hacker en planner van de heists. Werkt thuis tussen zijn computers en schermen en loopt met een wandelstok.                                                                      | Friend Request      |
+| Wade Hebert                      | Trevors trouwe, naïeve hulpje met tatoeages in zijn gezicht. Doet alles wat Trevor vraagt, ook als hij niet goed snapt waarom.                                                   | Mr. Philips         |
+| Lamar Davis                      | Franklins beste vriend uit de buurt: grote mond, slechte ideeën en de komische noot van het verhaal.                                                                             | Franklin and Lamar  |
+| Amanda, Jimmy en Tracey De Santa | Michaels disfunctionele gezin: een vrouw die hem bedriegt, een luie zoon die de hele dag gamet en een dochter die droomt van een tv-carrière.                                    | Complications       |
