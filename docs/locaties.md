@@ -1,6 +1,6 @@
 # Locaties
 
-De belangrijkste plekken van Los Santos.
+De belangrijkste plekken van GTAV.
 
 ## Los Santos
 
@@ -17,3 +17,11 @@ De rijke wijk, gebaseerd op Beverly Hills. Hier staat de villa van Michael en zi
 ## Vespucci Beach en Del Perro Pier
 
 Strand, boulevard en pier, naar het voorbeeld van Venice Beach en Santa Monica Pier. Toeristen, sportievelingen en straatartiesten lopen er door elkaar. Een goede plek om rond te hangen tussen twee missies.
+
+## Sandy Shores
+
+Een stoffig woestijndorp in Blaine County aan een zoutmeer, gebaseerd op de omgeving van de Salton Sea. Hier woont Trevor in zijn caravan, en van hieruit runt hij zijn zaakjes.
+
+## Mount Chiliad
+
+De hoogste berg van de map, in het noorden van Blaine County. Bekend om de kabelbaan, de afdaling met de mountainbike en het mysterie rond aliens dat spelers jarenlang bezighield.
